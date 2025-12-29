@@ -1,0 +1,19 @@
+.name{
+    padding: 15px;
+}
+
+.container{
+    display: flex;
+}
+
+
+.text{
+    width: 40%;
+    margin: 70px;
+    padding: 20px;
+    font-size: xx-large;
+    font-family: sans-serif;
+}
+.img{
+    width: 60%;
+}
